@@ -295,28 +295,6 @@
       } catch (e) {}
     }
 
-    // Live Tehran local clock in terminal stats card
-    var tehranEl = document.getElementById("tehran-clock");
-    if (tehranEl) {
-      function updateTehranClock() {
-        try {
-          var now = new Date();
-          var fmt = new Intl.DateTimeFormat("en-GB", {
-            timeZone: "Asia/Tehran",
-            hour: "2-digit",
-            minute: "2-digit",
-            second: "2-digit",
-            hour12: false
-          });
-          tehranEl.textContent = fmt.format(now) + " IRST";
-        } catch (e) {
-          tehranEl.textContent = "Tehran (UTC+3:30)";
-        }
-      }
-      updateTehranClock();
-      setInterval(updateTehranClock, 1000);
-    }
-
     // One-click copy email with toast feedback
     var copyBtns = document.querySelectorAll("[data-copy-text]");
     if (copyBtns.length) {
