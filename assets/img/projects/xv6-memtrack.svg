@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="Xv6 RISC-V Memtrack">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#271f1a"/>
+      <stop offset="100%" stop-color="#413127"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="400" fill="url(#bg)"/>
+  <rect x="84" y="144" width="70" height="112" rx="8" fill="rgba(255,255,255,0.1)" stroke="rgba(255,255,255,0.22)"/><text x="119" y="205" text-anchor="middle" font-family="monospace" font-size="13" font-weight="600" fill="rgba(255,255,255,0.85)">0x8000</text><rect x="163" y="144" width="70" height="112" rx="8" fill="rgba(255,255,255,0.1)" stroke="rgba(255,255,255,0.22)"/><text x="198" y="205" text-anchor="middle" font-family="monospace" font-size="13" font-weight="600" fill="rgba(255,255,255,0.85)">TEXT</text><rect x="242" y="144" width="70" height="112" rx="8" fill="rgba(255,255,255,0.1)" stroke="rgba(255,255,255,0.22)"/><text x="277" y="205" text-anchor="middle" font-family="monospace" font-size="13" font-weight="600" fill="rgba(255,255,255,0.85)">DATA</text><rect x="321" y="144" width="70" height="112" rx="8" fill="#f59e0b" stroke="rgba(255,255,255,0.22)"/><text x="356" y="205" text-anchor="middle" font-family="monospace" font-size="13" font-weight="600" fill="#111">HEAP</text><rect x="400" y="144" width="70" height="112" rx="8" fill="rgba(255,255,255,0.1)" stroke="rgba(255,255,255,0.22)"/><text x="435" y="205" text-anchor="middle" font-family="monospace" font-size="13" font-weight="600" fill="rgba(255,255,255,0.85)">FREE</text><rect x="479" y="144" width="70" height="112" rx="8" fill="#f59e0b" stroke="rgba(255,255,255,0.22)"/><text x="514" y="205" text-anchor="middle" font-family="monospace" font-size="13" font-weight="600" fill="#111">STACK</text><text x="320" y="302" text-anchor="middle" font-family="monospace" font-size="14" fill="#f59e0b">xv6 · RISC-V Virtual Memory</text>
+</svg>

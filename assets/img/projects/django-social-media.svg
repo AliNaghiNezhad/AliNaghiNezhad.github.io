@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="Django Social Media">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1e2923"/>
+      <stop offset="100%" stop-color="#2b4235"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="400" fill="url(#bg)"/>
+  
+        <rect x="88" y="92" width="180" height="216" rx="14" fill="rgba(255,255,255,0.07)" stroke="rgba(255,255,255,0.18)"/>
+        <circle cx="136" cy="136" r="18" fill="#4ade80" fill-opacity="0.3" stroke="#4ade80"/>
+        <rect x="166" y="128" width="76" height="10" rx="5" fill="rgba(255,255,255,0.75)"/>
+        <rect x="114" y="172" width="128" height="72" rx="8" fill="rgba(255,255,255,0.12)"/>
+        <rect x="114" y="260" width="52" height="10" rx="5" fill="#4ade80"/>
+        <path d="M276 200h74" stroke="#4ade80" stroke-width="2.5" stroke-dasharray="6 6"/>
+        <rect x="358" y="108" width="194" height="50" rx="10" fill="rgba(0,0,0,0.25)" stroke="rgba(255,255,255,0.16)"/>
+        <text x="378" y="138" font-family="monospace" font-size="14" fill="#4ade80">POST /api/photos</text>
+        <rect x="358" y="176" width="194" height="50" rx="10" fill="rgba(0,0,0,0.25)" stroke="rgba(255,255,255,0.16)"/>
+        <text x="378" y="206" font-family="monospace" font-size="14" fill="rgba(255,255,255,0.85)">POST /api/likes</text>
+        <rect x="358" y="244" width="194" height="50" rx="10" fill="rgba(0,0,0,0.25)" stroke="rgba(255,255,255,0.16)"/>
+        <text x="378" y="274" font-family="monospace" font-size="14" fill="rgba(255,255,255,0.7)">GET  /api/feed</text>
+</svg>
