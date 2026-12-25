@@ -281,6 +281,70 @@
           filterRepos();
         });
       });
+
+      // Support ?lang=<language> deep-linking from About page tech pills
+      try {
+        var params = new URLSearchParams(window.location.search);
+        var urlLang = (params.get("lang") || "").toLowerCase();
+        if (urlLang) {
+          var matchChip = document.querySelector('[data-repo-lang="' + urlLang + '"]');
+          if (matchChip) {
+            matchChip.click();
+          }
+        }
+      } catch (e) {}
+    }
+
+    // Live Tehran local clock in terminal stats card
+    var tehranEl = document.getElementById("tehran-clock");
+    if (tehranEl) {
+      function updateTehranClock() {
+        try {
+          var now = new Date();
+          var fmt = new Intl.DateTimeFormat("en-GB", {
+            timeZone: "Asia/Tehran",
+            hour: "2-digit",
+            minute: "2-digit",
+            second: "2-digit",
+            hour12: false
+          });
+          tehranEl.textContent = fmt.format(now) + " IRST";
+        } catch (e) {
+          tehranEl.textContent = "Tehran (UTC+3:30)";
+        }
+      }
+      updateTehranClock();
+      setInterval(updateTehranClock, 1000);
+    }
+
+    // One-click copy email with toast feedback
+    var copyBtns = document.querySelectorAll("[data-copy-text]");
+    if (copyBtns.length) {
+      var toast = document.getElementById("site-toast");
+      var toastTimer = null;
+      function showToast(msg) {
+        if (!toast) return;
+        toast.textContent = msg;
+        toast.classList.add("show");
+        if (toastTimer) clearTimeout(toastTimer);
+        toastTimer = setTimeout(function () {
+          toast.classList.remove("show");
+        }, 2200);
+      }
+      copyBtns.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var text = btn.getAttribute("data-copy-text") || "";
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(text).then(function () {
+              showToast("Copied: " + text);
+            }).catch(function () {
+              showToast(text);
+            });
+          } else {
+            showToast(text);
+          }
+        });
+      });
     }
   });
 })();
