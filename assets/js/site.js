@@ -9,7 +9,7 @@
     return [
       { section: "Navigation", title: "about", desc: "Home & introduction", url: r + "/index.html" },
       { section: "Navigation", title: "projects", desc: "Featured AI/RAG, backend, full-stack, and university projects", url: r + "/projects/index.html" },
-      { section: "Navigation", title: "repositories", desc: "GitHub profile & all 20 public repositories", url: r + "/repositories/index.html" },
+      { section: "Navigation", title: "repositories", desc: "GitHub profile & 18 featured repositories", url: r + "/repositories/index.html" },
       { section: "Navigation", title: "CV", desc: "Experience, teaching, education, projects, and skills", url: r + "/cv/index.html" },
       { section: "Navigation", title: "teaching", desc: "Teaching Assistantships at IUST", url: r + "/teaching/index.html" },
 
@@ -19,8 +19,7 @@
       { section: "Projects", title: "Apartment Manager (BMS)", desc: "Building Management System frontend with React, TypeScript, Zustand & shadcn/ui", url: r + "/projects/bms-frontend/index.html" },
       { section: "Projects", title: "Django Social Media", desc: "Original mini Instagram-like REST API with JWT auth, uploads, likes, comments & tests", url: r + "/projects/django-social-media/index.html" },
       { section: "Projects", title: "Rastin RTL", desc: "Persian RTL beautifier, Vazirmatn fonts, ad blocker & AI translator extension", url: r + "/projects/rastin-rtl/index.html" },
-      { section: "Projects", title: "Oghdeii (عقده ای)", desc: "Laptop chassis tap shortcuts & offline voice commands with faster-whisper", url: r + "/projects/oghdeii/index.html" },
-      { section: "Projects", title: "ProjectFlow", desc: "React 19 & TypeScript task manager with WebSocket sync & analytics", url: r + "/projects/projectflow/index.html" },
+      { section: "Projects", title: "ToDoList", desc: "React 19 & TypeScript task manager with WebSocket sync & analytics", url: r + "/projects/todolist/index.html" },
       { section: "Projects", title: "10 Fingers Type", desc: "Modern touch-typing trainer built with React 19, TypeScript & Redux Toolkit", url: r + "/projects/10-fingers-type/index.html" },
       { section: "Projects", title: "Django Store Project", desc: "RESTful e-commerce API built with Django & Django REST Framework", url: r + "/projects/django-store/index.html" },
       { section: "Projects", title: "GraphQL Django Store", desc: "Simple e-commerce store backend using Strawberry GraphQL & Django", url: r + "/projects/graphql-django-store/index.html" },
@@ -30,7 +29,6 @@
       { section: "Projects", title: "Xv6 RISC-V Memtrack", desc: "Kernel memory tracking extension for xv6-riscv", url: r + "/projects/xv6-memtrack/index.html" },
       { section: "Projects", title: "TLA Project (LL(1) & DPDA)", desc: "Mini compiler, FIRST/FOLLOW sets & interactive parse tree visualizer", url: r + "/projects/tla-project/index.html" },
       { section: "Projects", title: "Personal Finance Manager", desc: "PyQt6 desktop app with SQLite, Matplotlib, SMTP & Pytest", url: r + "/projects/personal-finance-manager/index.html" },
-      { section: "Projects", title: "VHDL Project", desc: "Computer Architecture hardware description project at IUST", url: r + "/projects/vhdl-project/index.html" },
       { section: "Projects", title: "Artificial Intelligence", desc: "AI coursework and algorithms implemented in Python", url: r + "/projects/artificial-intelligence/index.html" },
       { section: "Projects", title: "Discrete Math Project", desc: "Discrete Mathematics university project in C#", url: r + "/projects/discrete-math/index.html" },
 

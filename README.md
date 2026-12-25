@@ -5,8 +5,8 @@ A clean, lightweight, al-folio-inspired static portfolio website built for **Git
 ## Pages
 
 - `index.html` — About page with portrait, bio, Saipa Press & IUST highlights, and social links (Email, GitHub, LinkedIn, Telegram)
-- `projects/` — 20 projects grouped into Featured (`Pars RAG API`, `Pars RAG Web`, `Doratou`, `Apartment Manager (BMS)`, `Django Social Media`, `Rastin RTL`), Backend/Desktop/Apps, and University & Systems, plus individual detail pages
-- `repositories/` — GitHub stats cards (light/dark) + searchable/filterable grid of all 20 public project repositories
+- `projects/` — 18 projects grouped into Featured (`Pars RAG API`, `Pars RAG Web`, `Doratou`, `Apartment Manager (BMS)`, `Django Social Media`, `Rastin RTL`), Backend/Apps, and University & Systems, plus individual detail pages
+- `repositories/` — GitHub stats cards (light/dark) + searchable/filterable grid of 18 selected public repositories
 - `cv/` — Printable CV with Experience, Education (Sep 2023–Present), Selected Projects, Skills, Interests, and Languages
 - `teaching/` — Teaching Assistantships at IUST (Compiler Design, Database Systems Design, Algorithm Design)
 
